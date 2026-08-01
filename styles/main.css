@@ -2,7 +2,13 @@ body {
   margin: unset;
   background-color: #A6CFFA;
   overflow: hidden; }
-  body > section {
+
+.city-illustration {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; }
+  .city-illustration > section {
     width: 100vw;
     height: 100vh; }
 

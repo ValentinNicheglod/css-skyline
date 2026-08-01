@@ -1,13 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ilustración de una ciudad creada únicamente con HTML y CSS.">
+    <link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
     <link rel="stylesheet" href="styles/main.css">
-    <title>Document</title>
+    <title>Ciudad ilustrada con CSS</title>
 </head>
 <body>
+    <main>
+        <div
+            class="city-illustration"
+            role="img"
+            aria-label="Ilustración urbana realizada con CSS: edificios geométricos de distintas alturas, ventanas iluminadas, nubes y un cielo azul."
+        >
     <section class="background-skyline">
         <section class="cloud cloud-1">
             <div></div>
@@ -196,7 +204,7 @@
             </section>
         </div>
         <div class="building-2">
-            <img src="./assets/building-top-1.svg">
+            <img src="./assets/building-top-1.svg" alt="" aria-hidden="true">
             <div building>
                 <section>
                     <div>
@@ -326,5 +334,7 @@
             </section>
         </div>
     </section>
+        </div>
+    </main>
 </body>
 </html>
