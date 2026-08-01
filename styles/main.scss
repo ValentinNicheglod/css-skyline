@@ -1,0 +1,779 @@
+$black: #17132C;
+
+body {
+    margin: unset;
+
+    background-color: #A6CFFA;
+
+    overflow: hidden;
+
+    & > section {
+        
+        width: 100vw;
+        height: 100vh;
+    }
+}
+
+.background-skyline {
+    display: flex;
+    align-items: flex-end;
+
+    .cloud {
+        position: absolute;
+
+        * {
+            position: absolute;
+
+            height: auto;
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+            background-color: white;
+        }
+    }
+
+    .cloud-1 {
+        top: 5%;
+        left: 5%;
+
+        display: flex;
+
+        width: 20%;
+        height: auto;
+        
+        
+        aspect-ratio: 6/1;
+        overflow: hidden;
+        
+        /* * {
+            position: absolute;
+
+            height: auto;
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+            background-color: white;
+        } */
+
+        :nth-child(1) {
+            left: 0;
+            top: 50%;
+
+            width: 40%;
+        }
+
+        :nth-child(2) {
+            left: 25%;
+            top: 5%;
+
+            width: 55%;
+        }
+        
+        :nth-child(3) {
+            right: 0;
+            top: 62%;
+
+            width: 35%;
+        }
+    }
+
+    .cloud-2 {
+        top: 4%;
+        left: 68%;
+
+        display: flex;
+
+        width: 40%;
+        height: auto;
+        
+        
+        aspect-ratio: 6.5/1;
+        overflow: hidden;
+        
+        /* * {
+            position: absolute;
+
+            height: auto;
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+            background-color: white;
+        } */
+
+        :nth-child(1) {
+            left: 20%;
+            top: 50%;
+
+            width: 30%;
+        }
+
+        :nth-child(2) {
+            left: 25%;
+
+            width: 75%;
+        }
+        
+        :nth-child(3) {
+            bottom: 0;
+
+            width: 100%;
+            height: 5px;
+            border-radius: 5px;
+        }
+    }
+
+    .background-building {
+        height: 100%;
+
+        div {
+            background-color: #91C2F8;
+        }
+    }
+
+    .building-1 {
+        position: absolute;
+        display: flex;
+        align-items: flex-end;
+        
+        width: 12%;
+        height: 66%;
+
+        :first-child {
+            height: 100%;
+            width: 75%;
+        }
+
+        :last-child {
+            height: 75%;
+            width: 25%;
+        }
+    }
+
+    .building-2 {
+        position: absolute;
+        left: 33%;
+        height: 73%;
+        width: 9%;
+
+        :nth-child(1) {
+            width: 50%;
+            height: 5%;
+            margin: auto;
+        }
+
+        :nth-child(2) {
+            width: 100%;
+            height: 95%;
+        }
+    }
+
+    .building-3 {
+        position: absolute;
+        left: 68%;
+
+        display: flex;
+        align-items: flex-end;
+
+        height: 80%;
+        width: 10%;
+
+        section {
+            width: 45%;
+            height: 100%;
+
+            :nth-child(1) {
+                height: 10%;
+                width: 5px;
+
+                margin: auto;
+            }
+
+            :nth-child(2) {
+                width: 100%;
+                height: 90%;
+            }
+        }
+
+        :nth-child(2) {
+            width: 55%;
+            height: 80%;
+        }
+    }
+}
+
+.buildings-container {
+    display: flex;
+    align-items: flex-end;
+    position: absolute;
+    top: 0;
+
+    .building-1 {
+        position: absolute;
+        display: flex;
+        align-items: flex-end;
+        flex-direction: column;
+        
+        width: 12%;
+        height: 50%;
+
+        .building-top {
+            width: 70%;
+            height: 25%;
+            margin-right: auto;
+            
+            :nth-child(1) {
+                height: 70%;
+                width: 7px;
+                
+                margin-left: 35%;
+                background-color: $black;
+            }
+            
+            :nth-child(2) {
+                width: 100%;
+                height: 30%;
+                background-color: $black;
+            }
+        }
+
+        .building {
+            height: 75%;
+            width: 100%;
+
+            & > div {
+                display: flex;
+                width: 100%;
+                height: 15%;
+                border-bottom: 3px solid $black;
+                
+                div {
+                    width: 25%;
+                    background-color: #A7A8B2;
+                }
+
+                div:nth-child(1), div:nth-child(2) {
+                    border-right: 3px solid #42486C;
+                }
+
+                div:nth-child(4) {
+                    background-color: #42486C;
+                }
+            }
+        }
+        
+    }
+
+    .building-2 {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        left: 12%;
+        width: 19%;
+        height: 75%;
+
+        img {
+            margin: auto;
+            height: 20%;
+            width: 90%;
+        }
+
+        [building] {
+            display: flex;
+            width: 100%;
+            height: -webkit-fill-available;
+            padding-bottom: 24px;
+
+            section {
+                width: 50%;
+                height: 100%;
+                padding-top: 28px;
+
+                [window] {
+                    position: relative;
+                    width: 22%;
+                    height: 70%;
+                    background-color: #A7A8B2;
+
+                    &.round {
+                        border-top-right-radius: 9999px;
+                        border-top-left-radius: 9999px;
+                    }
+
+                    &::after {
+                        content: "";
+                        display: block;
+                        position: relative;
+                        top: 50%;
+                        height: 3px;
+                        width: 100%;
+                        background-color: #42486C;
+                    }
+                }
+
+                &:nth-child(1) {
+                    background-color: #FFFF;
+
+                    & > div {
+                        border-top: 3px solid #DED5E2;
+                    }
+                }
+
+                &:nth-child(2) {
+                    background-color: #6994DE;
+                    
+                    & > div {
+                        border-top: 3px solid #5673AD;
+                    }
+
+                    [window] {
+                        background-color: #17132C;
+
+                        &::after {
+                            background-color: #17132C;
+                        }
+                    }
+                }
+
+                & > div {
+                    height: 20%;
+                    display: flex;
+                    justify-content: space-evenly;
+                    align-items: center;
+                }
+            }
+        }
+    }
+
+    .building-3 {
+        position: absolute;
+        left: 31%;
+        display: flex;
+        align-items: flex-end;
+        height: 30%;
+        width: 25%;
+        background-color: $black;
+
+        section {
+            &:nth-child(1) {
+                width: 45%;
+                height: 90%;
+                margin-left: 15%;
+
+                & > div {
+                    position: relative;
+                    height: 20%;
+                    border-top: 3px solid $black;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        background-color: #FDF2CD;
+                        width: 7px;
+                        height: 100%;
+                    }
+                }
+
+                [window] {
+                    width: 14%;
+                    height: 100%;
+                    position: absolute;
+                }
+            }
+
+            &:nth-child(2) {
+                width: 18%;
+                height: 70%;
+                margin-left: 10%;
+                background-color: #A7A8B2;
+
+                & > div {
+                    position: relative;
+                    height: 25%;
+                    border-top: 3px solid $black;
+                }
+
+                [window] {
+                    width: 50%;
+                    height: 100%;
+                    position: absolute;
+                }
+            }
+
+            
+        }
+    }
+
+    .building-4 {
+        $block-width: 16.6666666667%;
+    
+        position: absolute;
+        left: 42%;
+        display: flex;
+        align-items: flex-end;
+        flex-direction: column;
+        
+        width: 15%;
+        height: 94%;
+    
+        .building-top {
+            width: calc(16.6666666667% * 4);
+            height: 5%;
+            margin: auto;
+            background-color: $black;
+            
+            div {
+                position: absolute;
+                height: 100%;
+                width: 3px;
+                background-color: $black;
+    
+                &:nth-child(2) {
+                    left: calc(16.6666666667% * 3);
+                }
+    
+                &:nth-child(3) {
+                    left: calc(16.6666666667% * 4);
+                }
+    
+                &:nth-child(4) {
+                    left: calc(16.6666666667% * 5);
+                }
+            }
+        }
+    
+        .building {
+            height: 95%;
+            width: 100%;
+    
+            & > div {
+                display: grid;
+                grid-auto-flow: row;
+                width: 100%;
+                height: 9%;
+    
+                &:not(:nth-child(1))::after {
+                    content: "";
+                    position: absolute;
+                    background-color: #E8DEEB;
+                    width: 7px;
+                    height: 100%;
+                }
+    
+                &.small-row {
+                    height: 4.5%;
+                    background-color: $black;
+    
+                    &::after {
+                        background-color: #FEF9F1;
+                    }
+                }
+                
+                &.main-row {                
+                    grid-template-columns: $block-width * 2 $block-width * 4;
+                    background-color: #42486C;
+                }
+    
+                &:nth-child(3) {
+                    grid-template-columns: $block-width * 2 $block-width * 4;
+                }
+    
+                &:nth-child(5) {
+                    grid-template-columns: $block-width $block-width auto $block-width $block-width;
+                }
+    
+                &:nth-child(7) {
+                    grid-template-columns: $block-width $block-width auto;
+    
+                    &::after {
+                        background-color: #BAB8CB;
+                    }
+                }
+    
+                &:nth-child(9) {
+                    grid-template-columns: auto $block-width $block-width auto;
+    
+                    &::after {
+                        background-color: #BAB8CB;
+                    }
+                }
+            }
+        }
+        
+    }
+    
+    .building-5 {
+        position: absolute;
+        left: 54%;
+        display: flex;
+        align-items: flex-end;
+        flex-direction: column;
+        
+        width: 18%;
+        height: 68%;
+    
+        .building-top {
+            width: 80%;
+            height: 38%;
+            margin: auto;
+            
+            [water-tank] {
+                height: 78%;
+                width: 25%;
+                margin: auto;
+
+                .tank {
+                    display: grid;
+                    grid-template-rows: 40% 60%;
+                    height: 75%;
+                    width: 100%;
+                    
+                    > :nth-child(1) {
+                        clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+                        background-color: #42486C;
+                    }
+                    
+                    :nth-child(2) {
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-around;
+                        height: 100%;
+                        background-color: $black;
+
+                        div {
+                            width: 100%;
+                            height: 3px;
+                            background-color: #42486C;
+                        }
+                    }
+                }
+
+                .base {
+                    position: relative;
+                    width: 60%;
+                    height: 25%;
+                    margin: auto;
+
+                    &::after, &::before {
+                        content: "";
+                        position: absolute;
+                        background-color: $black;
+                        width: 3px;
+                        height: 100%;
+                    }
+
+                    &::before {
+                        right: 0;
+                    }
+                }
+            }
+            
+            > :nth-child(2) {
+                display: flex;
+                width: 100%;
+                height: calc(22% - 3px);
+                border-bottom: 3px solid $black;
+
+                div {
+                    height: 100%;
+                    width: 50%;
+                }
+            }
+        }
+    
+        [building] {
+            display: flex;
+            width: 100%;
+            height: -webkit-fill-available;
+            padding-bottom: 24px;
+
+            section {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: repeat(4, 1fr);
+                padding: 11%;
+                grid-gap: 10% 40%;
+                width: 50%;
+                height: 93%;
+
+                [window] {
+                    position: relative;
+                    background-color: #A7A8B2;
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        top: 50%;
+                        height: 3px;
+                        width: 100%;
+                        background-color: #42486C;
+                    }
+                }
+
+                &:nth-child(1) {
+                    background-color: #FFFF;
+                }
+
+                &:nth-child(2) {
+                    background-color: #A7A8B2;
+
+                    [window] {
+                        background-color: #17132C;
+
+                        &::after {
+                            background-color: #17132C;
+                        }
+                    }
+                }
+            }
+        }
+        
+    }
+
+    .building-6 {
+        $block-width: 10%;
+    
+        position: absolute;
+        left: 82%;
+        bottom: 0;
+        display: flex;
+        align-items: flex-end;
+        flex-direction: column;
+        
+        width: 18%;
+        height: 60%;
+    
+        .building {
+            height: 100%;
+            width: 100%;
+    
+            & > div {
+                display: grid;
+                grid-auto-flow: row;
+                width: 100%;
+                height: 9%;
+    
+                &::after {
+                    content: "";
+                    position: absolute;
+                    background-color: #E8DEEB;
+                    width: 7px;
+                    height: inherit;
+                }
+
+                &:not(:last-of-type) {
+                    border-bottom: 3px solid $black;
+                }
+    
+                /* &.small-row {
+                    height: 4.5%;
+                    background-color: $black;
+    
+                    &::after {
+                        background-color: #FEF9F1;
+                    }
+                } */
+                
+                &.main-row {                
+                    grid-template-columns: $block-width * 2 $block-width * 4;
+                    background-color: #42486C;
+                }
+    
+                &:nth-child(3) {
+                    grid-template-columns: $block-width * 2 $block-width * 4;
+                }
+    
+                &:nth-child(5) {
+                    grid-template-columns: $block-width $block-width auto $block-width $block-width;
+                }
+    
+                &:nth-child(7) {
+                    grid-template-columns: $block-width $block-width auto;
+    
+                    &::after {
+                        background-color: #BAB8CB;
+                    }
+                }
+    
+                &:nth-child(9) {
+                    grid-template-columns: auto $block-width $block-width auto;
+    
+                    &::after {
+                        background-color: #BAB8CB;
+                    }
+                }
+            }
+        }
+        
+    }
+}
+
+.block-1 {
+    position: absolute;
+    left: 72%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width: 5%;
+    height: 30%;
+
+    div {
+        width: 100%;
+        height: 3px;
+        background-color: #17132C;
+    }
+}
+
+.block-2 {
+    position: absolute;
+    left: 68.5%;
+    width: 25%;
+    height: 11%;
+
+    div {
+        width: 100%;
+        height: 3px;
+        background-color: #17132C;
+    }
+}
+
+.block-3 {
+    position: absolute;
+    left: 74%;
+    width: 26%;
+    height: 46%;
+
+    div {
+        width: 100%;
+        height: 3px;
+        background-color: #17132C;
+    }
+}
+
+.bg-white {
+    background-color: #FFFF !important;
+}
+
+.bg-1 {
+    background-color: #6994DE !important;
+}
+
+.bg-2 {
+    background-color: #FDF2CD !important;
+}
+
+.bg-3 {
+    background-color: #E2B768 !important;
+}
+
+.bg-4 {
+    background-color: #42486C !important;
+}
+
+.bg-5 {
+    background-color: #DE9565 !important;
+}
+
+.bg-6 {
+    background-color: #A7A8B2 !important;
+}
+
+.bg-black {
+    background-color: #17132C;
+}
