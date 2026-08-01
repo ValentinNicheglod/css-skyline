@@ -1,5 +1,11 @@
 $black: #17132C;
 
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
 body {
     margin: unset;
 
@@ -8,16 +14,59 @@ body {
     overflow: hidden;
 }
 
-.city-illustration {
+main {
     position: relative;
     width: 100vw;
     height: 100vh;
     overflow: hidden;
+}
+
+.city-illustration {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 100vw;
+    height: 56.25vw;
+    transform: translateX(-50%);
+    overflow: hidden;
 
     & > section {
-        
-        width: 100vw;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+@media (min-aspect-ratio: 16 / 9) {
+    .city-illustration {
+        width: 177.7778vh;
         height: 100vh;
+    }
+}
+
+@media (max-aspect-ratio: 4 / 3) {
+    .city-illustration {
+        width: 177.7778vh;
+        height: 100vh;
+    }
+}
+
+@supports (height: 100dvh) {
+    main {
+        height: 100dvh;
+    }
+
+    @media (min-aspect-ratio: 16 / 9) {
+        .city-illustration {
+            width: 177.7778dvh;
+            height: 100dvh;
+        }
+    }
+
+    @media (max-aspect-ratio: 4 / 3) {
+        .city-illustration {
+            width: 177.7778dvh;
+            height: 100dvh;
+        }
     }
 }
 
